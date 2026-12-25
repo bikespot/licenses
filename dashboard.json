@@ -2,9 +2,9 @@
   "label": "Bikespot Dashboard",
   "packageName": "es.bikespot.pantalla",
   "iconUrl": "https://bikespot.github.io/licenses/dashboard-icono.png",
-  "latestApkUrl": "https://bikespot.github.io/licenses/dashboard-64.apk",
+  "latestApkUrl": "https://bikespot.github.io/licenses/dashboard-66.apk",
   "latestVersion": "1.2-prueba",
-  "latestVersionCode": 64,
+  "latestVersionCode": 66,
   "developer": "Bikespot",
   "description": "Potencia, pulso, velocidad y tus datos a pantalla completa en el Karoo.",
   "releaseNotes": "Versión de prueba para comprobar las actualizaciones."
